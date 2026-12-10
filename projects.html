@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Satwik Shreshth</title>
+  <meta name="description" content="Projects by Satwik Shreshth: conformal LLM hallucination detection, a 22-model LULC classification benchmark, autonomous robotics, embedded AI, computer vision, and remote sensing systems.">
+  <meta name="author" content="Satwik Shreshth">
+  <link rel="canonical" href="https://satwik-shreshth.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Satwik Shreshth">
+  <meta property="og:description" content="Research systems and software in AI, robotics, embedded vision, and geospatial analytics.">
+  <meta property="og:url" content="https://satwik-shreshth.github.io/projects.html">
+  <meta property="og:image" content="https://satwik-shreshth.github.io/satwik1-opt.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231f3a5f'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+
+  <header class="header" id="header">
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="education.html" class="nav-link">Education</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="cv.html" class="nav-link">CV</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="mobile-nav-overlay" id="mobileNav" aria-label="Mobile">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+    <a href="skills.html" class="nav-link">Skills</a>
+    <a href="experience.html" class="nav-link">Experience</a>
+    <a href="education.html" class="nav-link">Education</a>
+    <a href="achievements.html" class="nav-link">Achievements</a>
+    <a href="cv.html" class="nav-link">CV</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+  </nav>
+
+  <main id="main" class="section page-head">
+    <div class="section-head">
+      <span class="section-label">Portfolio</span>
+      <h1 class="page-title gradient-text">Projects &amp; Research</h1>
+      <p class="page-subtitle subheading-elegant">Research systems, papers, and software, from machine learning and autonomous robotics to embedded vision and geospatial analytics.</p>
+    </div>
+
+    <div class="projects-filters" id="projectFilters" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
+      <button class="filter-btn" data-filter="robotics" aria-pressed="false">Robotics</button>
+      <button class="filter-btn" data-filter="ml" aria-pressed="false">Machine Learning</button>
+      <button class="filter-btn" data-filter="iot" aria-pressed="false">IoT</button>
+      <button class="filter-btn" data-filter="remote-sensing" aria-pressed="false">Remote Sensing</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- ===== FLAGSHIP RESEARCH ===== -->
+      <article class="research-card" data-types="research,ml,remote-sensing">
+        <div class="research-inner">
+          <h2 class="research-title">Comprehensive Evaluation of Machine Learning and Deep Learning Models for Land Use and Land Cover Classification in East Sikkim</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> East Sikkim, India (~954 km²)</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> Multi-temporal imagery, 2019-2024</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="research-abstract">
+            My flagship AI research project: a publication-style benchmark of <strong>22 machine learning,
+            deep learning, transformer, stacking, ensemble, and feature-fusion approaches</strong> for LULC classification
+            over the ecologically sensitive Himalayan district of East Sikkim. The imagery comes from three sources:
+            Sentinel-2 optical, Sentinel-1 SAR, and SRTM topography. Each sample is described by a
+            <strong>24-dimensional feature vector</strong> (spectral bands, indices, SAR backscatter,
+            terrain, and texture) extracted via Google Earth Engine. <strong>Random Forest achieved the
+            best overall accuracy of 93.44%</strong> (Kappa 0.9206, Macro-F1 93.24%).
+          </p>
+
+          <div class="research-columns">
+            <div>
+              <div class="project-metrics">
+                <div class="metric"><div class="metric-value">22</div><div class="metric-label">Models</div></div>
+                <div class="metric"><div class="metric-value">93.44%</div><div class="metric-label">Best OA</div></div>
+                <div class="metric"><div class="metric-value">0.9206</div><div class="metric-label">Kappa</div></div>
+                <div class="metric"><div class="metric-value">24</div><div class="metric-label">Features</div></div>
+                <div class="metric"><div class="metric-value">10,530</div><div class="metric-label">Samples</div></div>
+                <div class="metric"><div class="metric-value">6</div><div class="metric-label">LULC Classes</div></div>
+              </div>
+              <div class="project-tech" style="margin-top:14px;">
+                <span class="tech-badge">Sentinel-1 SAR</span><span class="tech-badge">Sentinel-2</span><span class="tech-badge">SRTM</span>
+                <span class="tech-badge">Google Earth Engine</span><span class="tech-badge">PyTorch</span><span class="tech-badge">scikit-learn</span>
+                <span class="tech-badge">XGBoost / LightGBM / CatBoost</span><span class="tech-badge">Transformers</span><span class="tech-badge">Kaggle GPU</span>
+              </div>
+            </div>
+            <div class="research-diagram">
+              <img src="assets/thumbs/lulc22-overall-accuracy.jpg" alt="Bar chart comparing overall accuracy of all 22 models, with Random Forest highest at 93.44%" loading="lazy">
+              <span class="pipeline-steps">
+                <span class="pipeline-step">S1 + S2 + SRTM</span>
+                <span class="pipeline-step">GEE Feature Extraction (24-D)</span>
+                <span class="pipeline-step">22-Model Zoo</span>
+                <span class="pipeline-step">5-Fold CV</span>
+                <span class="pipeline-step">LULC Maps</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery: click to enlarge</span>
+            <div class="gallery-strip">
+              <a href="assets/lulc22-grouped-metrics.png" class="gallery-thumb" data-gallery="lulc22" data-caption="OA, Kappa, and Macro-F1 for all 22 models, grouped by metric"><img src="assets/thumbs/lulc22-grouped-metrics.jpg" alt="Grouped bar chart of overall accuracy, Kappa, and Macro-F1 for all 22 models" loading="lazy"></a>
+              <a href="assets/lulc22-ranking-table.png" class="gallery-thumb" data-gallery="lulc22" data-caption="Publication-style ranking table of all 22 models with OA, Kappa, and Macro-F1"><img src="assets/thumbs/lulc22-ranking-table.jpg" alt="Ranking table of all 22 models" loading="lazy"></a>
+              <a href="assets/lulc22-cm-random-forest.png" class="gallery-thumb" data-gallery="lulc22" data-caption="Confusion matrix of the best model, Random Forest (OA 93.44%)"><img src="assets/thumbs/lulc22-cm-random-forest.jpg" alt="Random Forest confusion matrix across the six LULC classes" loading="lazy"></a>
+              <a href="assets/lulc22-radar-f1.png" class="gallery-thumb" data-gallery="lulc22" data-caption="Per-class F1 radar chart comparing the top models"><img src="assets/thumbs/lulc22-radar-f1.jpg" alt="Radar chart of per-class F1 scores for top models" loading="lazy"></a>
+              <a href="assets/lulc22-oa-kappa-scatter.png" class="gallery-thumb" data-gallery="lulc22" data-caption="Overall accuracy vs Cohen's Kappa scatter across model families"><img src="assets/thumbs/lulc22-oa-kappa-scatter.jpg" alt="Scatter plot of overall accuracy versus Kappa for all models" loading="lazy"></a>
+              <a href="assets/lulc22-swin-folds.png" class="gallery-thumb" data-gallery="lulc22" data-caption="5-fold cross-validation accuracy of the custom Swin-Tiny-Tabular transformer"><img src="assets/thumbs/lulc22-swin-folds.jpg" alt="Fold-by-fold accuracy of the custom Swin-Tiny-Tabular model" loading="lazy"></a>
+            </div>
+          </div>
+
+          <details class="project-details">
+            <summary>Full 22-model leaderboard</summary>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <caption>Validation results on 3,246 held-out samples; six LULC classes, 24-D feature vector.</caption>
+                <thead>
+                  <tr><th>#</th><th>Model</th><th>Category</th><th class="num">OA (%)</th><th class="num">Kappa</th><th class="num">Macro F1 (%)</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="row-top"><td>1</td><td>Random Forest</td><td>Tree Ensemble</td><td class="num">93.44</td><td class="num">0.9206</td><td class="num">93.24</td></tr>
+                  <tr><td>2</td><td>CatBoost</td><td>Tree Ensemble</td><td class="num">93.01</td><td class="num">0.9154</td><td class="num">92.84</td></tr>
+                  <tr><td>3</td><td>Gradient Tree Boost</td><td>Tree Ensemble</td><td class="num">92.73</td><td class="num">0.9121</td><td class="num">92.49</td></tr>
+                  <tr><td>4</td><td>XGBoost</td><td>Tree Ensemble</td><td class="num">92.51</td><td class="num">0.9095</td><td class="num">92.26</td></tr>
+                  <tr><td>5</td><td>LightGBM</td><td>Tree Ensemble</td><td class="num">92.48</td><td class="num">0.9091</td><td class="num">92.25</td></tr>
+                  <tr><td>6</td><td>Soft Vote (Top-5)</td><td>Ensemble</td><td class="num">92.30</td><td class="num">0.9068</td><td class="num">92.15</td></tr>
+                  <tr><td>7</td><td>Weighted Soft Vote (Top-5)</td><td>Ensemble</td><td class="num">92.30</td><td class="num">0.9068</td><td class="num">92.15</td></tr>
+                  <tr><td>8</td><td>1D-CNN</td><td>Deep Neural Network</td><td class="num">92.17</td><td class="num">0.9052</td><td class="num">91.90</td></tr>
+                  <tr><td>9</td><td>Weighted Soft Vote (Top-3)</td><td>Ensemble</td><td class="num">92.11</td><td class="num">0.9045</td><td class="num">91.95</td></tr>
+                  <tr><td>10</td><td>MLP</td><td>Deep Neural Network</td><td class="num">91.90</td><td class="num">0.9019</td><td class="num">91.77</td></tr>
+                  <tr><td>11</td><td>SpectralFormer</td><td>Tabular Transformer</td><td class="num">91.87</td><td class="num">0.9016</td><td class="num">91.73</td></tr>
+                  <tr><td>12</td><td>Fusion SF+CatBoost (Emb)</td><td>Feature Fusion</td><td class="num">91.81</td><td class="num">0.9009</td><td class="num">91.70</td></tr>
+                  <tr><td>13</td><td>Fusion All+CatBoost</td><td>Feature Fusion</td><td class="num">91.77</td><td class="num">0.9005</td><td class="num">91.65</td></tr>
+                  <tr><td>14</td><td>TabTransformer</td><td>Tabular Transformer</td><td class="num">91.71</td><td class="num">0.8998</td><td class="num">91.47</td></tr>
+                  <tr><td>15</td><td>FT-Transformer</td><td>Tabular Transformer</td><td class="num">91.53</td><td class="num">0.8976</td><td class="num">91.41</td></tr>
+                  <tr><td>16</td><td>Fusion SF+CatBoost</td><td>Feature Fusion</td><td class="num">91.53</td><td class="num">0.8976</td><td class="num">91.43</td></tr>
+                  <tr><td>17</td><td>Swin-Tiny-Tabular (custom)</td><td>Vision Transformer (1D)</td><td class="num">90.83</td><td class="num">0.8890</td><td class="num">90.75</td></tr>
+                  <tr><td>18</td><td>Stacking MLP (Top-5)</td><td>Stacking</td><td class="num">90.57</td><td class="num">0.8862</td><td class="num">90.51</td></tr>
+                  <tr><td>19</td><td>Stacking LR (Top-5)</td><td>Stacking</td><td class="num">90.51</td><td class="num">0.8854</td><td class="num">90.45</td></tr>
+                  <tr><td>20</td><td>SVM</td><td>Classical ML</td><td class="num">90.20</td><td class="num">0.8815</td><td class="num">90.09</td></tr>
+                  <tr><td>21</td><td>KNN</td><td>Classical ML</td><td class="num">86.72</td><td class="num">0.8397</td><td class="num">86.64</td></tr>
+                  <tr><td>22</td><td>Naive Bayes</td><td>Classical ML</td><td class="num">84.20</td><td class="num">0.8095</td><td class="num">84.23</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+
+          <details class="project-details">
+            <summary>Technical details</summary>
+            <ul>
+              <li><strong>Model paradigms:</strong> classical ML (Random Forest, SVM, KNN, Naive Bayes), gradient boosting (XGBoost, LightGBM, CatBoost, GTB), deep networks (MLP, 1D-CNN), tabular transformers (TabTransformer, FT-Transformer, SpectralFormer, custom Swin-Tiny-Tabular), and hybrids (soft voting, stacking, feature fusion).</li>
+              <li><strong>Feature vector (24-D):</strong> Sentinel-2 bands B2-B12, spectral indices (NDVI, NDVI-diff, NDWI, MNDWI, NDBI, NDRE, NDSI, NBR, BSI), Sentinel-1 VV/VH backscatter, SRTM elevation/slope/northness, and GLCM texture (contrast, entropy).</li>
+              <li><strong>Dataset:</strong> 10,530 labeled samples (7,284 train / 3,246 validation) across 6 classes: built-up, vegetation/forest, agriculture, water, barren rock, and snow/glaciers.</li>
+              <li><strong>Custom architecture:</strong> Swin-Tiny-Tabular, a 27M-parameter 1D adaptation of the Swin Transformer with windowed self-attention, patch merging, and stochastic depth, trained with 5-fold stratified CV (OOF accuracy 90.83%).</li>
+              <li><strong>Top results:</strong> Random Forest 93.44% OA, CatBoost 93.01%, Gradient Tree Boost 92.73%. Tree ensembles led all paradigms on this tabular spectral task.</li>
+            </ul>
+          </details>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/lulc-22-models-comparison" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== TRUST-LLM ===== -->
+      <article class="project-card featured" data-types="ml,research">
+        <div class="project-visual chart"><img src="assets/thumbs/trust-llm-pipeline.jpg" alt="TRUST-LLM pipeline: question through Mistral-7B, four uncertainty scores, conformal calibration, trust or flag decision" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">TRUST-LLM: Conformal Hallucination Detection</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> Mistral-7B (4-bit) · Kaggle T4×2</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            Can an LLM's uncertainty be turned into a provable guarantee instead of a raw confidence score? I applied
+            split conformal prediction to four uncertainty-scoring methods (log-probability, token entropy, semantic
+            entropy, self-consistency), calibrating a formal trust region on TriviaQA (α = 0.10) and stress-testing it
+            on adversarial TruthfulQA and domain-shifted NQ-Open and MedMCQA, 1,100 questions, 6,600 generations,
+            under three hours on free-tier GPUs with no fine-tuning. Key finding: coverage and detection utility move
+            in opposite directions under shift, and the MedMCQA failure is a concept shift that importance-weighted
+            recalibration provably cannot repair.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">0.90</div><div class="metric-label">Target Coverage</div></div>
+            <div class="metric"><div class="metric-value">0.826</div><div class="metric-label">Best OOD F1</div></div>
+            <div class="metric"><div class="metric-value">4 × 4</div><div class="metric-label">Methods × Domains</div></div>
+            <div class="metric"><div class="metric-value">6,600</div><div class="metric-label">Generations</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">Conformal Prediction</span><span class="tech-badge">PyTorch</span>
+            <span class="tech-badge">Transformers</span><span class="tech-badge">Mistral-7B 4-bit</span>
+            <span class="tech-badge">Sentence-Transformers</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/trust-llm-pipeline.png" class="gallery-thumb" data-gallery="trust-llm" data-caption="Pipeline: greedy + 5 stochastic generations feed four uncertainty scores; a conformal threshold τ calibrated on TriviaQA decides trust vs flag"><img src="assets/thumbs/trust-llm-pipeline.jpg" alt="TRUST-LLM pipeline overview diagram" loading="lazy"></a>
+              <a href="assets/trust-llm-coverage.png" class="gallery-thumb" data-gallery="trust-llm" data-caption="Conformal coverage across domain shift, self-inconsistency violates the 0.90 target worst on TruthfulQA (0.581)"><img src="assets/thumbs/trust-llm-coverage.jpg" alt="Bar chart of conformal coverage per method across four test conditions" loading="lazy"></a>
+              <a href="assets/trust-llm-f1.png" class="gallery-thumb" data-gallery="trust-llm" data-caption="Hallucination-detection F1 with the same τ, self-inconsistency is the best detector on TruthfulQA (F1 0.826) yet nearly useless on MedMCQA"><img src="assets/thumbs/trust-llm-f1.jpg" alt="Bar chart of hallucination detection F1 per method across four test conditions" loading="lazy"></a>
+              <a href="assets/trust-llm-auroc-heatmap.png" class="gallery-thumb" data-gallery="trust-llm" data-caption="AUROC across domains, every method collapses to chance (~0.5) on MedMCQA, the signature of concept shift"><img src="assets/thumbs/trust-llm-auroc-heatmap.jpg" alt="Heatmap of AUROC for four methods across four QA datasets" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/trust-llm-conformal-hallucination-detection" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 1. Dissertation ===== -->
+      <article class="project-card featured" data-types="robotics,iot,research">
+        <div class="project-visual chart"><img src="assets/thumbs/dissertation-overlay.jpg" alt="Overlaid best-trial trajectories comparing manual and autonomous navigation" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Communication-Integrated Mobile Environmental Monitoring Framework</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> Sikkim University &amp; CSIR-CMERI</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025-2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            A unified autonomous robotic platform for environmental monitoring: YOLO-seg vision-guided navigation
+            (mask mAP@50 = 0.988) ONNX-optimized to 15.4 FPS on a Raspberry Pi CPU, fused with a tuned PID controller
+            and a full sensor-to-cloud communication stack (Flask, Firebase, ThingSpeak, SQLite).
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">95.37%</div><div class="metric-label">Accuracy</div></div>
+            <div class="metric"><div class="metric-value">87.4%</div><div class="metric-label">RMSE ↓</div></div>
+            <div class="metric"><div class="metric-value">15.4</div><div class="metric-label">FPS on Pi</div></div>
+            <div class="metric"><div class="metric-value">40</div><div class="metric-label">Trials</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">Raspberry Pi</span><span class="tech-badge">YOLO-seg</span><span class="tech-badge">ONNX Runtime</span>
+            <span class="tech-badge">PID Control</span><span class="tech-badge">Flask</span><span class="tech-badge">Firebase</span>
+            <span class="tech-badge">SQLite</span><span class="tech-badge">Arduino</span><span class="tech-badge">ESP32</span>
+          </div>
+          <details class="project-details">
+            <summary>Technical details</summary>
+            <ul>
+              <li>PID controller (Kp = 13.2, Kd = 0.475) achieves 95.37% tracking accuracy and an 87.4% RMSE reduction versus manual teleoperation across 40 controlled trials.</li>
+              <li>YOLO-seg navigation model optimized through ONNX conversion: 15.4 FPS at 64.8 ms latency on Raspberry Pi CPU, a 1.57× speedup.</li>
+              <li>Communication stack streams multi-sensor environmental data to Firebase and ThingSpeak with SQLite local buffering and a Flask dashboard.</li>
+            </ul>
+          </details>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/nav-error-over-time.png" class="gallery-thumb" data-gallery="dissertation" data-caption="Tracking error over time: best autonomous trial vs best manual trial"><img src="assets/thumbs/nav-error-over-time.jpg" alt="Tracking error over time for the best manual and autonomous trials" loading="lazy"></a>
+              <a href="assets/env-flask-dashboard.png" class="gallery-thumb" data-gallery="dissertation" data-caption="Live Flask dashboard of the environmental monitoring stack"><img src="assets/thumbs/env-flask-dashboard.jpg" alt="Flask dashboard showing live environmental sensor readings" loading="lazy"></a>
+              <a href="assets/env-thingspeak-dashboard.png" class="gallery-thumb" data-gallery="dissertation" data-caption="ThingSpeak cloud dashboard receiving the streamed sensor data"><img src="assets/thumbs/env-thingspeak-dashboard.jpg" alt="ThingSpeak dashboard with streamed environmental data channels" loading="lazy"></a>
+              <a href="assets/nav-waterfall.png" class="gallery-thumb" data-gallery="dissertation" data-caption="Waterfall chart of the 87.4% RMSE improvement from manual to autonomous control"><img src="assets/thumbs/nav-waterfall.jpg" alt="Waterfall chart showing RMSE improvement from manual to autonomous navigation" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/mca-dissertation" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 2. Smart Environment Monitor ===== -->
+      <article class="project-card" data-types="iot,ml">
+        <div class="project-visual chart"><img src="assets/thumbs/env-monitor-models.jpg" alt="Performance comparison of the three machine learning models in the monitoring pipeline" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Smart Environment Monitor</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> Raspberry Pi &amp; Arduino</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            ML-augmented IoT sensing platform running three models (classification, clustering, and anomaly
+            detection) behind a 6-level alert engine. Data flows from Arduino through a Raspberry Pi into SQLite,
+            Firebase, and ThingSpeak, with a Flask dashboard on top.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">scikit-learn</span><span class="tech-badge">Flask</span>
+            <span class="tech-badge">Firebase</span><span class="tech-badge">ThingSpeak</span><span class="tech-badge">SQLite</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/env-flask-dashboard.png" class="gallery-thumb" data-gallery="env-monitor" data-caption="Flask dashboard with live sensor readings and alert levels"><img src="assets/thumbs/env-flask-dashboard.jpg" alt="Flask dashboard of the smart environment monitor" loading="lazy"></a>
+              <a href="assets/env-thingspeak-dashboard.png" class="gallery-thumb" data-gallery="env-monitor" data-caption="ThingSpeak cloud channels receiving streamed sensor data"><img src="assets/thumbs/env-thingspeak-dashboard.jpg" alt="ThingSpeak dashboard with sensor data channels" loading="lazy"></a>
+              <a href="assets/env-roc-all-models.png" class="gallery-thumb" data-gallery="env-monitor" data-caption="ROC curves comparing all models in the pipeline"><img src="assets/thumbs/env-roc-all-models.jpg" alt="ROC curves for all models in the monitoring pipeline" loading="lazy"></a>
+              <a href="assets/env-rf-features.png" class="gallery-thumb" data-gallery="env-monitor" data-caption="Random Forest feature importance for air-quality classification"><img src="assets/thumbs/env-rf-features.jpg" alt="Feature importance chart of the Random Forest classifier" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/smart-env-monitor" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://huggingface.co/satwikshreshth1/smart-env-monitor-models" target="_blank" rel="noopener" class="project-link"><i class="fas fa-brain" aria-hidden="true"></i> Models</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 3. Tripathagamini-S Auto ===== -->
+      <article class="project-card" data-types="robotics,ml">
+        <div class="project-visual chart"><img src="assets/thumbs/tripathagamini-accuracy.jpg" alt="In-band accuracy distribution of the hybrid ML and PID controller across runs" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Tripathagamini-S Autonomous Robot</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> CSIR-CMERI, Micro Robotics Lab</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> Feb-Mar 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            A line-following robot built in four versions: v1 YOLO ONNX vision (25-30 FPS), v2 CSV trajectory
+            logging, v3 five-channel IR array at 100 Hz via Arduino, and v4 hybrid ML + PID control reaching 99.6%
+            in-band accuracy. The trained model is published on HuggingFace.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">99.6%</div><div class="metric-label">Accuracy</div></div>
+            <div class="metric"><div class="metric-value">97.9%</div><div class="metric-label">Error Energy ↓</div></div>
+            <div class="metric"><div class="metric-value">100 Hz</div><div class="metric-label">Control Rate</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">YOLO</span><span class="tech-badge">scikit-learn</span><span class="tech-badge">PID Control</span>
+            <span class="tech-badge">IR Sensors</span><span class="tech-badge">Arduino</span><span class="tech-badge">HuggingFace</span>
+          </div>
+          <details class="project-details">
+            <summary>Technical details</summary>
+            <ul>
+              <li>Hybrid controller: a Random Forest residual-error predictor trained on 208,983 time steps augments a classical PID loop, cutting MAE by 92.1% and error energy by 97.9%.</li>
+              <li>Lyapunov stability of the hybrid ML + PID architecture formally proven.</li>
+              <li>Training data (221,967 rows over 100 robot runs) published on Kaggle; Optuna-tuned model (432 MB) on HuggingFace.</li>
+            </ul>
+          </details>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/trip-accuracy-proof.png" class="gallery-thumb" data-gallery="trip-auto" data-caption="Accuracy verification: 99.6% of samples within the target error band"><img src="assets/thumbs/trip-accuracy-proof.jpg" alt="Accuracy proof chart showing in-band samples" loading="lazy"></a>
+              <a href="assets/trip-ml-contribution.png" class="gallery-thumb" data-gallery="trip-auto" data-caption="Contribution of the ML residual predictor on top of the PID baseline"><img src="assets/thumbs/trip-ml-contribution.jpg" alt="Chart of the machine learning contribution to control performance" loading="lazy"></a>
+              <a href="assets/trip-lyapunov-energy.png" class="gallery-thumb" data-gallery="trip-auto" data-caption="Lyapunov energy function decreasing over time, supporting the stability proof"><img src="assets/thumbs/trip-lyapunov-energy.jpg" alt="Lyapunov energy decay plot" loading="lazy"></a>
+              <a href="assets/trip-metrics-table.png" class="gallery-thumb" data-gallery="trip-auto" data-caption="Summary metrics table: PID baseline vs hybrid ML + PID"><img src="assets/thumbs/trip-metrics-table.jpg" alt="Metrics table comparing PID and hybrid controllers" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/Tripathagamini-S_Auto" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://huggingface.co/satwikshreshth1/pid-ml-follower-model" target="_blank" rel="noopener" class="project-link"><i class="fas fa-brain" aria-hidden="true"></i> Model</a>
+            <a href="https://www.kaggle.com/datasets/satwikshreshth01/path-error-data" target="_blank" rel="noopener" class="project-link"><i class="fas fa-database" aria-hidden="true"></i> Dataset</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 4. YOLO Edge Optimization ===== -->
+      <article class="project-card" data-types="robotics,ml">
+        <div class="project-visual photo"><img src="assets/yolo-track-frame.jpg" alt="Robot camera frame from the custom path segmentation dataset" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">YOLO Edge Optimization</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> CSIR-CMERI</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            Model-to-deployment pipeline for real-time path segmentation on Raspberry Pi. I built a custom 289-image
+            dataset, trained YOLO-seg, and converted it to ONNX at 320×320, reaching 15.4 FPS / 64.8 ms, a 1.57×
+            speedup with zero memory leaks over a 30-minute stability run.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">15.4</div><div class="metric-label">FPS</div></div>
+            <div class="metric"><div class="metric-value">64.8 ms</div><div class="metric-label">Latency</div></div>
+            <div class="metric"><div class="metric-value">1.57×</div><div class="metric-label">Speedup</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">YOLO-seg</span><span class="tech-badge">ONNX Runtime</span>
+            <span class="tech-badge">Raspberry Pi</span><span class="tech-badge">Ultralytics</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/yolo-benchmark.png" class="gallery-thumb" data-gallery="yolo-edge" data-caption="PyTorch vs ONNX on Raspberry Pi 5: 101.6 ms → 64.8 ms and 9.8 → 15.4 FPS, a 1.57× speedup"><img src="assets/thumbs/yolo-benchmark.jpg" alt="Benchmark bars comparing PyTorch and ONNX inference time and FPS on Raspberry Pi 5" loading="lazy"></a>
+              <a href="assets/yolo-seg-examples.png" class="gallery-thumb" data-gallery="yolo-edge" data-caption="Custom path segmentation dataset: RGB frames (top) and annotated path masks (bottom)"><img src="assets/thumbs/yolo-seg-examples.jpg" alt="Three dataset frames with their path segmentation masks overlaid" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/YOLOv8-Path-Segmentation-RealTime-Optimization" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 5. Image to Sketch ===== -->
+      <article class="project-card" data-types="ml">
+        <div class="project-visual chart"><img src="assets/thumbs/sketch-results.jpg" alt="Photo, ground-truth sketch, and U-Net predicted sketch for three test faces" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Image to Sketch using U-Net</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> TensorFlow / Keras</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            U-Net CNN for photo-to-pencil-sketch transformation trained with a custom MAE + SSIM loss, reaching an
+            85% SSIM score. Deployed as a Streamlit web app with sub-2-second inference.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">85%</div><div class="metric-label">SSIM</div></div>
+            <div class="metric"><div class="metric-value">&lt;2 s</div><div class="metric-label">Inference</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">TensorFlow / Keras</span><span class="tech-badge">U-Net</span><span class="tech-badge">Streamlit</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/sketch-results.png" class="gallery-thumb" data-gallery="img-sketch" data-caption="Held-out test faces: input photo, ground-truth sketch, and the U-Net prediction"><img src="assets/thumbs/sketch-results.jpg" alt="Grid of photos, true sketches, and predicted sketches from the U-Net model" loading="lazy"></a>
+              <a href="assets/sketch-error-map.png" class="gallery-thumb" data-gallery="img-sketch" data-caption="Pixel-wise absolute error map between the true and predicted sketch"><img src="assets/thumbs/sketch-error-map.jpg" alt="True sketch, predicted sketch, and pixel-wise error heatmap" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/Image_To_Sketch" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Manual vs Autonomous study ===== -->
+      <article class="project-card" data-types="robotics,research">
+        <div class="project-visual chart"><img src="assets/thumbs/nav-trajectories.jpg" alt="Trajectories of all 40 trials, 20 manual versus 20 autonomous" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Manual vs Autonomous Navigation: Experimental Comparison</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> Sikkim University &amp; CSIR-CMERI</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> Mar-Apr 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            40-trial controlled study comparing autonomous YOLO + PID navigation against human teleoperation:
+            mean RMSE 2.119 cm vs 16.768 cm (87.4% reduction), accuracy 95.37% vs 63.32%, Cohen's d = 8.944.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">YOLO</span><span class="tech-badge">Homography</span><span class="tech-badge">PID Control</span>
+            <span class="tech-badge">OpenCV</span><span class="tech-badge">Statistical Analysis</span>
+          </div>
+          <details class="project-details">
+            <summary>Key statistics (20 + 20 trials)</summary>
+            <div class="data-table-wrap">
+              <table class="data-table" style="min-width:420px;">
+                <thead>
+                  <tr><th>Metric</th><th class="num">Manual</th><th class="num">Autonomous</th><th class="num">Improvement</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="row-top"><td>Mean RMSE</td><td class="num">16.768 cm</td><td class="num">2.119 cm</td><td class="num">87.4%</td></tr>
+                  <tr><td>Median RMSE</td><td class="num">16.211 cm</td><td class="num">1.849 cm</td><td class="num">88.6%</td></tr>
+                  <tr><td>Std deviation</td><td class="num">2.101 cm</td><td class="num">0.977 cm</td><td class="num">53.5%</td></tr>
+                  <tr><td>Tracking accuracy</td><td class="num">63.32%</td><td class="num">95.37%</td><td class="num">+32.05 pp</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">Mann-Whitney U = 400, p = 3.40×10⁻⁸; permutation test p &lt; 0.0001; Cohen's d = 8.944 (exceptionally large effect).</p>
+          </details>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/nav-violin.png" class="gallery-thumb" data-gallery="nav-study" data-caption="Box and violin plots of RMSE: manual vs autonomous across all 40 trials"><img src="assets/thumbs/nav-violin.jpg" alt="Box and violin plot comparing manual and autonomous RMSE distributions" loading="lazy"></a>
+              <a href="assets/nav-waterfall.png" class="gallery-thumb" data-gallery="nav-study" data-caption="Waterfall chart of the 87.4% RMSE improvement"><img src="assets/thumbs/nav-waterfall.jpg" alt="Waterfall chart of RMSE improvement" loading="lazy"></a>
+              <a href="assets/nav-error-over-time.png" class="gallery-thumb" data-gallery="nav-study" data-caption="Tracking error over time for the best trial of each mode"><img src="assets/thumbs/nav-error-over-time.jpg" alt="Error over time for best manual and autonomous trials" loading="lazy"></a>
+              <a href="assets/nav-summary-table.png" class="gallery-thumb" data-gallery="nav-study" data-caption="Full summary statistics table from the study"><img src="assets/thumbs/nav-summary-table.jpg" alt="Summary statistics table of the navigation study" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/manual-vs-autonomous-vision-based-robot-navigation" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== ML-Augmented PID ===== -->
+      <article class="project-card" data-types="robotics,ml,research">
+        <div class="project-visual chart"><img src="assets/thumbs/pid-ml-rmse.jpg" alt="RMSE comparison between the baseline PID and the Optuna-tuned hybrid controller" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">ML-Augmented PID Control</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> Sikkim University &amp; CSIR-CMERI</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Advanced</span>
+          </p>
+          <p class="project-desc">
+            Hybrid control research: a Random Forest residual predictor trained on 208,983 time steps layered on a
+            PID loop. Results: 92.1% MAE reduction, 97.9% error energy reduction, and 99.6% in-band accuracy, with
+            Lyapunov stability formally proven.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">scikit-learn</span><span class="tech-badge">PID Control</span>
+            <span class="tech-badge">Lyapunov Stability</span><span class="tech-badge">Arduino</span><span class="tech-badge">Raspberry Pi</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/pid-predicted-actual.png" class="gallery-thumb" data-gallery="pid-ml" data-caption="Predicted vs actual residual error of the tuned Random Forest model"><img src="assets/thumbs/pid-predicted-actual.jpg" alt="Predicted versus actual scatter plot of the tuned model" loading="lazy"></a>
+              <a href="assets/pid-optuna-history.png" class="gallery-thumb" data-gallery="pid-ml" data-caption="Optuna hyperparameter optimization history"><img src="assets/thumbs/pid-optuna-history.jpg" alt="Optuna optimization history chart" loading="lazy"></a>
+              <a href="assets/pid-feature-importance.png" class="gallery-thumb" data-gallery="pid-ml" data-caption="Feature importances of the tuned residual predictor"><img src="assets/thumbs/pid-feature-importance.jpg" alt="Feature importance chart of the tuned model" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/Tripathagamini-S_Auto" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://github.com/satwik-shreshth/pid-ml-follower" target="_blank" rel="noopener" class="project-link"><i class="fas fa-database" aria-hidden="true"></i> Training Repo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Homography platform ===== -->
+      <article class="project-card" data-types="robotics">
+        <div class="project-visual chart"><img src="assets/thumbs/homography-trial.jpg" alt="Best trial trajectory analysis from homography-based tracking" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Tripathagamini-S: Homography Trajectory Tracking</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-building" aria-hidden="true"></i> CSIR-CMERI, Micro Robotics Lab</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2026</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            Web-teleoperated robot with homography-based trajectory analysis: 4-point interactive calibration and
+            simultaneous path + robot tracking at 30+ FPS, serving as the ground-truth measurement platform for the
+            navigation study.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Homography</span><span class="tech-badge">OpenCV</span><span class="tech-badge">Flask</span>
+            <span class="tech-badge">PCA9685</span><span class="tech-badge">Raspberry Pi</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/homog-rmse.png" class="gallery-thumb" data-gallery="homography" data-caption="Per-trial RMSE from homography-based trajectory tracking"><img src="assets/thumbs/homog-rmse.jpg" alt="Per-trial RMSE comparison chart" loading="lazy"></a>
+              <a href="assets/homog-boxplot.png" class="gallery-thumb" data-gallery="homography" data-caption="Tracking error distribution across all logged trials"><img src="assets/thumbs/homog-boxplot.jpg" alt="Boxplot of tracking error distribution" loading="lazy"></a>
+              <a href="assets/homog-summary-stats.png" class="gallery-thumb" data-gallery="homography" data-caption="Summary statistics table of the tracking experiments"><img src="assets/thumbs/homog-summary-stats.jpg" alt="Summary statistics table" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/Tripathagamini-S" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Adversarial robustness ===== -->
+      <article class="project-card" data-types="ml">
+        <div class="project-visual chart"><img src="assets/thumbs/adversarial-fgsm.jpg" alt="FGSM attack visualization showing clean images, perturbations, and adversarial results" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Adversarial Robustness on CIFAR-10</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> PyTorch</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            Complete adversarial robustness pipeline: FGSM and PGD attacks implemented from scratch, followed by
+            PGD adversarial training as a defense, with publication-ready robustness visualizations.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">PyTorch</span><span class="tech-badge">FGSM / PGD</span><span class="tech-badge">CIFAR-10</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/adv-robustness-curves.png" class="gallery-thumb" data-gallery="adversarial" data-caption="Robustness curves: accuracy vs attack strength (epsilon) for standard and adversarially trained models"><img src="assets/thumbs/adv-robustness-curves.jpg" alt="Robustness curves under increasing attack strength" loading="lazy"></a>
+              <a href="assets/adv-final-comparison.png" class="gallery-thumb" data-gallery="adversarial" data-caption="Final comparison of clean and adversarial accuracy before and after PGD adversarial training"><img src="assets/thumbs/adv-final-comparison.jpg" alt="Final comparison chart of model robustness" loading="lazy"></a>
+              <a href="assets/adv-summary-table.png" class="gallery-thumb" data-gallery="adversarial" data-caption="Summary table of attack and defense results"><img src="assets/thumbs/adv-summary-table.jpg" alt="Summary table of adversarial robustness results" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/PGD-Robustness-CIFAR" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Sound detection ===== -->
+      <article class="project-card" data-types="ml">
+        <div class="project-visual chart"><img src="assets/thumbs/sound-confusion-matrices.jpg" alt="Confusion matrices of the SVM and MLP scream classifiers" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Scream / Non-Scream Sound Detection</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> Raspberry Pi</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            Binary audio classification for real-time distress-sound detection, engineered for edge deployment on
+            Raspberry Pi. Trained SVM and MLP classifiers on 26 MFCC-based features extracted from 3,128 audio
+            clips, the SVM reaches 94.89% accuracy (F1 0.95, ROC-AUC 0.986) on the held-out test set.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">94.89%</div><div class="metric-label">SVM Accuracy</div></div>
+            <div class="metric"><div class="metric-value">0.986</div><div class="metric-label">ROC-AUC</div></div>
+            <div class="metric"><div class="metric-value">3,128</div><div class="metric-label">Audio Clips</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span><span class="tech-badge">MFCC Features</span><span class="tech-badge">SVM / MLP</span><span class="tech-badge">Raspberry Pi</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/sound-confusion-matrices.png" class="gallery-thumb" data-gallery="sound-det" data-caption="Confusion matrices: SVM (94.89% accuracy) vs MLP (93.77%) on the 626-clip test set"><img src="assets/thumbs/sound-confusion-matrices.jpg" alt="Side-by-side confusion matrices for the SVM and MLP classifiers" loading="lazy"></a>
+              <a href="assets/sound-roc-svm.png" class="gallery-thumb" data-gallery="sound-det" data-caption="SVM ROC curve, AUC 0.9861"><img src="assets/thumbs/sound-roc-svm.jpg" alt="ROC curve of the SVM classifier with AUC 0.9861" loading="lazy"></a>
+              <a href="assets/sound-roc-mlp.png" class="gallery-thumb" data-gallery="sound-det" data-caption="MLP ROC curve, AUC 0.9828"><img src="assets/thumbs/sound-roc-mlp.jpg" alt="ROC curve of the MLP classifier with AUC 0.9828" loading="lazy"></a>
+              <a href="assets/sound-feature-space.png" class="gallery-thumb" data-gallery="sound-det" data-caption="PCA projection of the 26-dimensional MFCC feature space, colored by class"><img src="assets/thumbs/sound-feature-space.jpg" alt="PCA scatter plot of scream and non-scream audio features" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/Sound_Detection_Scream_NonScream" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== GEE LULC ===== -->
+      <article class="project-card" data-types="remote-sensing,ml">
+        <div class="project-visual photo"><img src="assets/thumbs/lulc-east-sikkim-map.jpg" alt="Classified land cover map of East Sikkim produced in Google Earth Engine" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Satellite Land Cover Classification (GEE)</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-satellite" aria-hidden="true"></i> Google Earth Engine</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            Random Forest land cover mapping over East Sikkim with multi-year Sentinel-2 composites: 92% accuracy
+            across five classes over 500+ km², with an automated GEE + QGIS workflow.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Google Earth Engine</span><span class="tech-badge">Sentinel-2</span>
+            <span class="tech-badge">NDVI / NDWI / NDBI</span><span class="tech-badge">QGIS</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/gee-cm-rf.png" class="gallery-thumb" data-gallery="gee-lulc" data-caption="Random Forest confusion matrix on the validation samples"><img src="assets/thumbs/gee-cm-rf.jpg" alt="Random Forest confusion matrix" loading="lazy"></a>
+              <a href="assets/gee-roc-macro.png" class="gallery-thumb" data-gallery="gee-lulc" data-caption="Macro-average ROC curves: Random Forest vs Gradient Tree Boost"><img src="assets/thumbs/gee-roc-macro.jpg" alt="Macro-average ROC curves for RF and GTB" loading="lazy"></a>
+              <a href="assets/gee-accuracy-table.png" class="gallery-thumb" data-gallery="gee-lulc" data-caption="Accuracy summary table: RF vs GTB"><img src="assets/thumbs/gee-accuracy-table.jpg" alt="Accuracy summary table comparing classifiers" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/LULC_Classification" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== NDWI ===== -->
+      <article class="project-card" data-types="remote-sensing">
+        <div class="project-visual photo"><img src="assets/thumbs/ndwi-classification-map.jpg" alt="NDWI water and non-water classification map of Chilika Lake" loading="lazy"></div>
+        <div class="project-body">
+          <h2 class="project-title">Water Body Mapping: NDWI &amp; Sentinel-2</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-satellite" aria-hidden="true"></i> Google Earth Engine</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Intermediate</span>
+          </p>
+          <p class="project-desc">
+            Automated water body detection using NDWI on Sentinel-2 imagery over Chilika Lake, Odisha. The GEE +
+            QGIS workflow delineated 3,264 individual water bodies totalling ~55,823 hectares from the 2023
+            composite, with full raster-to-vector statistics on the size distribution.
+          </p>
+          <div class="project-metrics">
+            <div class="metric"><div class="metric-value">3,264</div><div class="metric-label">Water Bodies</div></div>
+            <div class="metric"><div class="metric-value">55,823 ha</div><div class="metric-label">Mapped Area</div></div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">NDWI</span><span class="tech-badge">Google Earth Engine</span>
+            <span class="tech-badge">Sentinel-2</span><span class="tech-badge">QGIS</span>
+          </div>
+          <div class="project-gallery">
+            <span class="gallery-title"><i class="fas fa-chart-column" aria-hidden="true"></i> Results gallery</span>
+            <div class="gallery-strip">
+              <a href="assets/ndwi-classification-map.png" class="gallery-thumb" data-gallery="ndwi" data-caption="Continuous NDWI classification of Chilika Lake, dark blue = water, green/yellow = non-water"><img src="assets/thumbs/ndwi-classification-map.jpg" alt="NDWI classification map of Chilika Lake" loading="lazy"></a>
+              <a href="assets/ndwi-raster-map.png" class="gallery-thumb" data-gallery="ndwi" data-caption="Thresholded NDWI raster separating water and non-water regions"><img src="assets/thumbs/ndwi-raster-map.jpg" alt="Binary water and non-water raster map of Chilika Lake" loading="lazy"></a>
+              <a href="assets/ndwi-area-histogram.png" class="gallery-thumb" data-gallery="ndwi" data-caption="Size distribution of the 3,264 delineated water bodies with summary statistics"><img src="assets/thumbs/ndwi-area-histogram.jpg" alt="Histogram of water body sizes with summary statistics" loading="lazy"></a>
+              <a href="assets/ndwi-study-area.png" class="gallery-thumb" data-gallery="ndwi" data-caption="Study area: Chilika Lake, Odisha, with India inset map"><img src="assets/thumbs/ndwi-study-area.jpg" alt="Study area map of Chilika Lake with India inset" loading="lazy"></a>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/NDWI_Chilika" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CSV sensor logger ===== -->
+      <article class="project-card" data-types="iot">
+        <div class="project-visual" aria-hidden="true"><i class="fas fa-file-csv"></i></div>
+        <div class="project-body">
+          <h2 class="project-title">CSV Sensor Logger</h2>
+          <p class="project-meta">
+            <span><i class="fas fa-microchip" aria-hidden="true"></i> Raspberry Pi</span>
+            <span><i class="fas fa-calendar" aria-hidden="true"></i> 2025</span>
+            <span><i class="fas fa-signal" aria-hidden="true"></i> Beginner</span>
+          </p>
+          <p class="project-desc">
+            Flask-based sensor monitoring utility for Raspberry Pi with live readings and one-click CSV export.
+            This is the data-capture backbone reused across my robotics experiments.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Flask</span><span class="tech-badge">PySerial</span><span class="tech-badge">CSV</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/satwik-shreshth/csv-sensor-logger" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-icon" aria-hidden="true">S</span>Satwik Shreshth</a>
+          <p>Doctoral Research Fellow in Computer Science, Central University of South Bihar. Research in ML, DL, FL, TinyML with Transformers, RS and GIS.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Connect</h2>
+          <ul>
+            <li><a href="mailto:satwikshreshth2002@gmail.com">Email</a></li>
+            <li><a href="https://github.com/satwik-shreshth" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/satwik-shreshth-5310372b7" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://huggingface.co/satwikshreshth1" target="_blank" rel="noopener">HuggingFace</a></li>
+            <li><a href="https://www.kaggle.com/satwikshreshth01" target="_blank" rel="noopener">Kaggle</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> Satwik Shreshth. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="mailto:satwikshreshth2002@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          <a href="https://github.com/satwik-shreshth" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/satwik-shreshth-5310372b7" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          <a href="https://wa.me/917260091323" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
